@@ -1,0 +1,6 @@
+@HomeMartWebAPI_HostAddress = http://localhost:5207
+
+GET {{HomeMartWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
